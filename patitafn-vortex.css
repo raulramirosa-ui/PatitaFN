@@ -1,70 +1,69 @@
-/* PatitaFN x Vortex Team — PS4 white/blue edit skin */
-.edit .controller.ds4,
-.controller.ds4.edit {
+/* PatitaFN x Vortex Team — PS4 white + subtle blue custom CSS */
+.controller.ds4 {
   position: relative;
 }
 
-/* Subtle blue accents while keeping the original white PS4 shell */
-.edit .ds4 .dpad,
-.edit .ds4 .sticks {
-  filter: hue-rotate(185deg) saturate(.72) brightness(1.05);
+/* Clean, restrained blue accents */
+.ds4 .dpad,
+.ds4 .sticks,
+.ds4 .face,
+.ds4 .stick {
+  filter: hue-rotate(190deg) saturate(.48);
 }
-.edit .ds4 .touchpad {
+
+/* Central name and team label */
+.ds4 .touchpad {
   position: absolute;
   overflow: visible;
 }
-.edit .ds4 .touchpad::before {
+.ds4 .touchpad::before {
   content: "Patita FN";
   position: absolute;
   left: 0;
   right: 0;
   top: 24px;
   color: #172235;
-  font: italic 900 25px/1.1 Arial, sans-serif;
-  letter-spacing: -.8px;
+  font: 800 25px/1.1 Arial, sans-serif;
+  letter-spacing: -.7px;
   text-align: center;
   text-shadow: 0 1px 0 #fff;
+  pointer-events: none;
 }
-.edit .ds4 .touchpad::after {
+.ds4 .touchpad::after {
   content: "Vortex Team";
   position: absolute;
   left: 0;
   right: 0;
   top: 62px;
-  color: #1769d2;
-  font: italic 800 15px/1 Arial, sans-serif;
-  letter-spacing: .3px;
+  color: #2876c9;
+  font: 700 14px/1 Arial, sans-serif;
+  letter-spacing: .5px;
   text-align: center;
-}
-
-/* Social tags placed on the lower grips */
-.edit .controller.ds4::before {
-  content: "♪  @PatitaFN";
-  position: absolute;
-  z-index: 20;
-  left: 42px;
-  bottom: 42px;
-  color: #172235;
-  font: 800 15px/1 Arial, sans-serif;
-  text-shadow: 0 1px 0 #fff;
-  pointer-events: none;
-}
-.edit .controller.ds4::after {
-  content: "▣  @PatitaFN";
-  position: absolute;
-  z-index: 20;
-  right: 42px;
-  bottom: 42px;
-  color: #172235;
-  font: 800 15px/1 Arial, sans-serif;
-  text-shadow: 0 1px 0 #fff;
   pointer-events: none;
 }
 
-/* Restrained blue highlight on the sticks and D-pad */
-.edit .ds4 .stick {
-  filter: hue-rotate(185deg) saturate(.75);
+/* Social labels on the lower left and right grips */
+.controller.ds4::before {
+  content: "TikTok  @PatitaFN";
+  position: absolute;
+  z-index: 50;
+  left: 38px;
+  bottom: 36px;
+  color: #172235;
+  font: 700 12px/1 Arial, sans-serif;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #fff;
+  pointer-events: none;
 }
-.edit .ds4 .face {
-  filter: hue-rotate(185deg) saturate(.65);
+.controller.ds4::after {
+  content: "Twitch  @PatitaFN";
+  position: absolute;
+  z-index: 50;
+  right: 38px;
+  bottom: 36px;
+  color: #172235;
+  font: 700 12px/1 Arial, sans-serif;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 #fff;
+  pointer-events: none;
 }
